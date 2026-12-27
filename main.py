@@ -4,7 +4,8 @@ import os
 
 LINE = (
     "Please cover your bowl, wipe the glass, and take your Tupperware home. "
-    "I reheat lunches; I do not archive them. With love, the microwave."
+    "I reheat lunches; I do not curate them for future archaeologists. "
+    "With warm regards, the microwave."
 )
 
 
